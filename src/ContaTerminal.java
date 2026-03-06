@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class ContaTerminal {
-    public static void main() {
+    public static void main(String [] args) {
         Scanner input = new Scanner(System.in);
 
         System.out.println("Por favor, informe seu nome.");
